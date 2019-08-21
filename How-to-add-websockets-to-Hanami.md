@@ -152,7 +152,7 @@ At this point, if we weren't using Iodine, you would not be able to do any of th
 ## Now what?
 
 Well, now we can use this new information. Let's write some more code.
-1. Create a file called in `/lib/middleware` called `controller.rb`
+1. Create a file in `/lib/middleware` called `controller.rb`
 ```
 module Websocket
   class Controller
