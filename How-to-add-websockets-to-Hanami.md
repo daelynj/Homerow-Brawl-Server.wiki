@@ -232,7 +232,7 @@ You are going to have to look at Iodine documentation to utilize the `connection
 
 # Credits
 
-Thank you to the Author of Iodine, [boazsegev](https://github.com/boazsegev) on GitHub, who was a great help explaining everything that I wrote here.
+Thank you to the Author of Iodine, [boazsegev](https://github.com/boazsegev) on GitHub, who was a great help providing insight on many of the issues I faced while developing the [Homerow Brawl Server](https://github.com/daelynj/Homerow-Brawl-Server).
 
 ## Sources
 
