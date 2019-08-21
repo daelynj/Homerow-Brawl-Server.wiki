@@ -1,0 +1,1 @@
+Welcome to the Homerow-Brawl-Server wiki!
