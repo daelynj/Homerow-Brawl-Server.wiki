@@ -180,7 +180,7 @@ module Websocket
   end
 end
 ```
-What we have basically done is highjack incoming websocket upgrades and attached our `Controller` class to the request.
+What we have basically done is highjack incoming websocket upgrades and attach our `Controller` class to the requests.
 
 We are saying:
 * "if this is a websocket request, use this `Controller` and return `200 OK`" (per the Rack spec)
