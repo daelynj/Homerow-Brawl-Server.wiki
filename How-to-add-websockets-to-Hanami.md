@@ -92,6 +92,14 @@ Hanami.configure do
 end
 ```
 
+## Important to note
+
+The `middleware.use` and `.use` methods create an **ordered nested chain**.
+
+This is important to note, by example:
+
+Any User Authentication Middleware should probably be placed before the websocket middleware to guarantee that only authenticated users are able to open a connection and send / receive data.
+
 ### Writing the Middleware
 
 Remember, we are writing Rack compliant code, so we need our middleware to look like this:
