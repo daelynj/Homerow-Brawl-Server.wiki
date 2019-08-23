@@ -74,7 +74,7 @@ You can specify things like:
 - port: `iodine -p 4003`
 - threads / workers: `iodine -t 16 -w 4`
 
-### Implement the Middleware
+## Implement the Middleware
 
 Based off of [Hanami's documentation for adding middleware](https://guides.hanamirb.org/projects/rack-middleware/) we need to do just that. Unfortunately this documentation doesn't go very far, so we will work through the rest.
 
@@ -101,7 +101,7 @@ Hanami.configure do
 end
 ```
 
-## Important to note
+### Important to note!
 
 The `middleware.use` and `.use` methods create an **ordered nested chain**.
 
