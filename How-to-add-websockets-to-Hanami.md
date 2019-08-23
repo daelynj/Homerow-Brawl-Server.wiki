@@ -65,6 +65,15 @@ First we need to install [Iodine](); this is as simple as adding Iodine to your 
 
 [Here is an example Gemfile](https://github.com/daelynj/Homerow-Brawl-Server/blob/master/Gemfile) with [Iodine](https://github.com/boazsegev/iodine)
 
+### Important to note!
+
+From this point onwards you must execute your Hanami application from the command line by typing `iodine` or `bundler exec iodine`.
+
+You can specify things like:
+
+- port: `iodine -p 4003`
+- threads / workers: `iodine -t 16 -w 4`
+
 ### Implement the Middleware
 
 Based off of [Hanami's documentation for adding middleware](https://guides.hanamirb.org/projects/rack-middleware/) we need to do just that. Unfortunately this documentation doesn't go very far, so we will work through the rest.
