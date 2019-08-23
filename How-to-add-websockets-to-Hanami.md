@@ -162,6 +162,8 @@ end
 ```
 2. Now let's make some modifications to `/lib/middleware/connection.rb`
 ```
+require './lib/middleware/websocket/controller'
+
 module Websocket
   class Connection
     def initialize(app)
