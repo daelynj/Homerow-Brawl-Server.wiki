@@ -204,7 +204,7 @@ This is another place where Iodine comes in magnificently.
 
 All subsequent websocket traffic from a given connection will be routed to the `Controller`.
 
-Iodine provides a handful of methods for websockets that aren't inherently clear from it's documentation.
+Iodine provides a handful of methods for websockets also found in its documentation in a handful of places.
 
 They are as follows:
 ```
@@ -239,6 +239,23 @@ The [Homerow Brawl Server](https://github.com/daelynj/Homerow-Brawl-Server) is a
 ## You need to know
 
 You are going to have to look at Iodine documentation to utilize the `connection` parameter above to start influencing your websocket connections. [This can be found here](https://www.rubydoc.info/github/boazsegev/iodine/master/Iodine/Connection)
+
+# What now?
+
+Given the above information, we can really start to use Iodine in magnificent ways.
+
+Right away we can see by the [connection documentation](https://www.rubydoc.info/github/boazsegev/iodine/master/Iodine/Connection) that you can access the same `env` as before that we were interacting with in the `connection.rb` file.
+
+It's important to note that most (or all) of the HTTP data is still available through the `connection.env` variable. And since the `env` variable is a writable Hash, it could also be used to store a connection's specific state.
+
+Example use of the Iodine `connection` parameter:
+
+In the [Homerow Brawl Server](https://github.com/daelynj/Homerow-Brawl-Server/blob/master/lib/middleware/websocket/controller.rb) `controller.rb` file and subsequent files, we do a few things with this.
+
+1. We grab the URL path info of an incoming connection: `room_id = connection.env['PATH_INFO']`
+2. We `subscribe` that connection to the room it's trying to join: `connection.subscribe "#{room.id}"`
+3. We `write` a message to that connection: `connection.write('hello!')`
+4. We `publish` a message to the whole room: `connection.publish "#{room_id}", "#{'hello!'}"`
 
 # Credits
 
