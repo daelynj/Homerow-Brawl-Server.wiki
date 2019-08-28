@@ -261,10 +261,14 @@ Example use of the Iodine `connection` parameter:
 
 In the [Homerow Brawl Server](https://github.com/daelynj/Homerow-Brawl-Server/blob/master/lib/middleware/websocket/controller.rb) `controller.rb` file and subsequent files, we do a few things with this.
 
-1. We grab the URL path info of an incoming connection: `room_id = connection.env['PATH_INFO']`
-2. We `subscribe` that connection to the room it's trying to join: `connection.subscribe "#{room.id}"`
-3. We `write` a message to that connection: `connection.write('hello!')`
-4. We `publish` a message to the whole room: `connection.publish "#{room_id}", "#{'hello!'}"`
+1. We grab the URL path info of an incoming connection:
+`room_id = connection.env['PATH_INFO']`
+2. We `subscribe` that connection to the room it's trying to join:
+`connection.subscribe "#{room.id}"`
+3. We `write` a message to that connection:
+`connection.write('hello!')`
+4. We `publish` a message to the whole room:
+`connection.publish "#{room_id}", "#{'hello!'}"`
 
 # Credits
 
